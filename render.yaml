@@ -1,0 +1,14 @@
+services:
+  - type: worker
+    name: whatsapp-devotional-agent
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false   # Set this manually in Render dashboard
+      - key: RECIPIENT_PHONE
+        sync: false   # Set this manually in Render dashboard
+      - key: NODE_ENV
+        value: production

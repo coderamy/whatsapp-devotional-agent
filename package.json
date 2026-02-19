@@ -1,0 +1,21 @@
+{
+    "name": "whatsapp-devotional-agent",
+    "version": "1.0.0",
+    "description": "Free WhatsApp daily devotional agent using Gemini API and whatsapp-web.js",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "test:send": "node index.js --test",
+        "list:groups": "node find-groups.js"
+    },
+    "dependencies": {
+        "@google/generative-ai": "^0.21.0",
+        "dotenv": "^16.4.5",
+        "node-cron": "^3.0.3",
+        "qrcode-terminal": "^0.12.0",
+        "whatsapp-web.js": "^1.26.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}

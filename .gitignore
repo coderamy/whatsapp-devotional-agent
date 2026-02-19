@@ -1,0 +1,18 @@
+# Environment variables
+.env
+
+# Dependencies
+node_modules/
+
+# WhatsApp session data
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Local data and logs
+logs/
+data/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
